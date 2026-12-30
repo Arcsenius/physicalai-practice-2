@@ -1,0 +1,3 @@
+experiment,iterations,episodes,grasped,successful,success_rate,mean_reward,mean_distance_m
+baseline,1001,10,10,10,1.0,1521.2220876634121,0.008602742281636457
+half_iterations,500,10,0,0,0.0,702.006134301424,0.3679568429262307
